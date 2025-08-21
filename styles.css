@@ -1,0 +1,57 @@
+body {
+    color: rgb(236, 196, 255);
+    background: rgb(175, 105, 223);
+    margin: 0px;
+    font-family: "Emilys Candy", serif;
+    margin-bottom: 100px;
+}
+header {
+    border-bottom: solid 2px rgb(238, 228, 247);
+    padding: 20px;
+    font-size: 30px;
+    color: rgb(146, 155, 240)
+}
+.chamada{
+    background: rgb(81, 53, 145);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.chamada-texto{
+    margin-right: 5%;
+}
+h1{
+    font-size: 40px;
+
+}
+p{
+    font-size: 20px;
+}
+img{
+    height: 200px;
+}
+
+.categorias-videos{
+    display: flex;
+    overflow-x: auto;
+    gap: 20px;
+}
+.categoria{
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 50px;
+}
+.categorias-videos img{
+    opacity: 0.5;
+}
+.categorias-videos img:hover{
+    opacity: 1.0;
+    border: 1px solid rgb(11, 121, 129);
+}
+.categoria h2{
+    color: rgb(146, 155, 240)
+}
+
